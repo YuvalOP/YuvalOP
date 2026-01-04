@@ -1,16 +1,31 @@
-## Hi there 👋
+### Hey there! 👋 I'm a Math & CS Student
 
-<!--
-**YuvalOP/YuvalOP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I love turning complex math into working code. I'm currently working on my BSc and spending my free time exploring signal processing, building research tools, and messing around with Linux.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 My Toolbox
+I mostly work with **Python**, **C**, and **MATLAB** to solve problems. Here is what I use:
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-%23e16737.svg?style=for-the-badge&logo=mathworks&logoColor=white)
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+
+**For research & experiments:**
+![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### 🔭 What I'm Up To
+Right now, I'm deep into a couple of projects:
+* **The MUSIC Algorithm:** I'm refining a project on *Direction of Arrival* estimation—basically trying to make the algorithm more efficient and accurate.
+* **Fourier Analysis Library:** Building my own library to handle spectral analysis (lots of Gaussian functions and complex transforms).
+
+---
+
+### 📫 Let's Chat
+If you want to talk about math, code, or research, feel free to reach out!
+* **Email:** [YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)
