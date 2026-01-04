@@ -15,17 +15,17 @@ I mostly work with **Python**, **C**, and **MATLAB** to solve problems. Here is 
 **For research & experiments:**
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat-square&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ### 🔭 What I'm Up To
 Right now, I'm deep into a couple of projects:
 * **The MUSIC Algorithm:** I'm refining a project on *Direction of Arrival* estimation—basically trying to make the algorithm more efficient and accurate.
-* **Fourier Analysis Library:** Building my own library to handle spectral analysis (lots of Gaussian functions and complex transforms).
+* **Fourier Analysis Library:** Building my own library to handle spectral analysis (lots of Gaussian functions and complex transforms), with applications in fourier inspired learning algorithms and noise analysis.
+* **Laplace transform inversion:** writing my seminary work on analytical methods of inverting the laplace transform. extending the seminar to a practical project about numerical models of laplace inversion and comparison with novel Machine learning approaches to this facinating and application-filled problem
 
 ---
 
 ### 📫 Let's Chat
 If you want to talk about math, code, or research, feel free to reach out!
-* **Email:** [YOUR_EMAIL@gmail.com](mailto:YOUR_EMAIL@gmail.com)
+* **Email:** [yuvaltamar08@gmail.com](mailto:YOUR_EMAIL@gmail.com)
